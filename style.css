@@ -1,0 +1,99 @@
+:root {
+  --primaryDark: #051F20;
+  --primary: #0B2B26;
+  --accent: #235347;
+  --soft: #8EB69B;
+  --backgroundSoft: #DAF1DE;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--backgroundSoft);
+  margin: 0;
+  padding: 0;
+  color: var(--primaryDark);
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(5, 31, 32, 0.15);
+  border: 2px solid rgba(142, 182, 155, 0.35);
+}
+
+h1 {
+  text-align: center;
+  color: var(--primaryDark);
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  text-align: center;
+  color: var(--accent);
+  font-size: 20px;
+  margin-top: 30px;
+  margin-bottom: 18px;
+}
+
+.info {
+  background: linear-gradient(135deg, var(--backgroundSoft), #ffffff);
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  border-left: 6px solid var(--soft);
+  box-shadow: 0 4px 10px rgba(11, 43, 38, 0.08);
+}
+
+.info p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: var(--primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 kolom tetap */
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(5, 31, 32, 0.12);
+  text-align: center;
+  border: 2px solid rgba(142, 182, 155, 0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px rgba(5, 31, 32, 0.18);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 4px solid var(--soft);
+}
+
+.card-body {
+  padding: 14px 12px;
+  color: var(--primaryDark);
+  font-size: 14px;
+}
+
+.card-body p {
+  margin: 6px 0;
+  color: var(--primary);
+}
+
+.card-body b {
+  color: var(--accent);
+}
